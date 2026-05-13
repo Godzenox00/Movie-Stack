@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Movie Stack</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+        <div class="logo-dot"></div>
+        Movie Stack
+    </div>
+
+    <ul>
+        <li>Home</li>
+    </ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <h1>Find movies instantly</h1>
+
+    <p>
+        Search movies, ratings, cast and plot details.
+    </p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search movies"
+        >
+
+        <button onclick="searchMovies()">
+            Search
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Movies -->
+
+<section class="movies">
+
+    <div class="movie-grid" id="movieGrid"></div>
+
+    <div class="loader" id="loader">
+        Loading...
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+    © 2026 Zenox. All rights reserved.
+</footer>
+
+<script src="api.js"></script>
+
+</body>
+</html>
