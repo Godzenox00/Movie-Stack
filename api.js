@@ -1,1 +1,110 @@
-const _0x3e8a86=_0x2ae4;function _0x2ae4(_0x31987d,_0x1f0eeb){_0x31987d=_0x31987d-0x117;const _0x454cf3=_0x454c();let _0x2ae4a8=_0x454cf3[_0x31987d];return _0x2ae4a8;}(function(_0x81a841,_0x5d6a8e){const _0x494587=_0x2ae4,_0x141fac=_0x81a841();while(!![]){try{const _0x443713=-parseInt(_0x494587(0x125))/0x1+parseInt(_0x494587(0x12d))/0x2+parseInt(_0x494587(0x12e))/0x3+parseInt(_0x494587(0x11a))/0x4+parseInt(_0x494587(0x119))/0x5+-parseInt(_0x494587(0x140))/0x6+-parseInt(_0x494587(0x129))/0x7;if(_0x443713===_0x5d6a8e)break;else _0x141fac['push'](_0x141fac['shift']());}catch(_0xfa56f0){_0x141fac['push'](_0x141fac['shift']());}}}(_0x454c,0x25284));const API_KEY=_0x3e8a86(0x122),movieGrid=document[_0x3e8a86(0x130)](_0x3e8a86(0x12a)),loader=document[_0x3e8a86(0x130)](_0x3e8a86(0x138));async function searchMovies(){const _0x3ebce2=_0x3e8a86,_0x31d7ab=document[_0x3ebce2(0x130)]('searchInput')[_0x3ebce2(0x139)];if(_0x31d7ab[_0x3ebce2(0x134)]()==='')return;movieGrid['innerHTML']='',loader[_0x3ebce2(0x126)][_0x3ebce2(0x127)]=_0x3ebce2(0x13e);try{const _0x2c0eba=await fetch(_0x3ebce2(0x128)+API_KEY+_0x3ebce2(0x11c)+_0x31d7ab),_0x13d5a4=await _0x2c0eba['json']();loader[_0x3ebce2(0x126)][_0x3ebce2(0x127)]=_0x3ebce2(0x121);if(_0x13d5a4[_0x3ebce2(0x141)]==='False'){movieGrid[_0x3ebce2(0x120)]='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p>No\x20movies\x20found.</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20';return;}_0x13d5a4[_0x3ebce2(0x13b)]['forEach'](async _0x2de857=>{const _0x44faa9=_0x3ebce2,_0x4b581c=await fetch(_0x44faa9(0x128)+API_KEY+'&i='+_0x2de857[_0x44faa9(0x12f)]+_0x44faa9(0x118)),_0x5583f2=await _0x4b581c[_0x44faa9(0x11b)](),_0x3aab27=document[_0x44faa9(0x124)](_0x44faa9(0x133));_0x3aab27[_0x44faa9(0x137)][_0x44faa9(0x11d)]('card'),_0x3aab27['innerHTML']=_0x44faa9(0x12b)+(_0x5583f2['Poster']!==_0x44faa9(0x12c)?_0x5583f2[_0x44faa9(0x11e)]:'https://via.placeholder.com/300x450')+_0x44faa9(0x11f)+_0x5583f2[_0x44faa9(0x13f)]+_0x44faa9(0x132)+_0x5583f2['Year']+_0x44faa9(0x123)+_0x5583f2['imdbRating']+_0x44faa9(0x135)+_0x5583f2[_0x44faa9(0x144)]+_0x44faa9(0x142),movieGrid[_0x44faa9(0x117)](_0x3aab27);});}catch(_0x217cff){loader['style']['display']='none',movieGrid[_0x3ebce2(0x120)]=_0x3ebce2(0x13c),console[_0x3ebce2(0x13a)](_0x217cff);}}document[_0x3e8a86(0x130)](_0x3e8a86(0x143))[_0x3e8a86(0x136)]('keypress',function(_0x4700e3){const _0x30ca4e=_0x3e8a86;_0x4700e3[_0x30ca4e(0x13d)]===_0x30ca4e(0x131)&&searchMovies();});function _0x454c(){const _0x16fc7b=['1212995aejEdN','304084ZgrlUh','json','&s=','add','Poster','\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22card-content\x22>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h2>','innerHTML','none','d8f069d8','</span>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22rating\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20IMDb\x20','createElement','12272YRZiLc','style','display','https://www.omdbapi.com/?apikey=','1902957kPHEGj','movieGrid','\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<img\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20class=\x22poster\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20src=\x22','N/A','433926bmaEnw','397320mGBNYK','imdbID','getElementById','Enter','</h2>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22meta\x22>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span>','div','trim','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</span>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p\x20class=\x22plot\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','addEventListener','classList','loader','value','log','Search','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p>Something\x20went\x20wrong.</p>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','key','block','Title','1390224WxQJyf','Response','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</p>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','searchInput','Plot','appendChild','&plot=short'];_0x454c=function(){return _0x16fc7b;};return _0x454c();}
+const API_KEY = "d8f069d8";
+
+const movieGrid = document.getElementById("movieGrid");
+const loader = document.getElementById("loader");
+
+async function searchMovies(){
+
+    const query =
+        document.getElementById("searchInput").value;
+
+    if(query.trim() === ""){
+        return;
+    }
+
+    movieGrid.innerHTML = "";
+    loader.style.display = "block";
+
+    try{
+
+        const response = await fetch(
+            `https://www.omdbapi.com/?apikey=${API_KEY}&s=${query}`
+        );
+
+        const data = await response.json();
+
+        loader.style.display = "none";
+
+        if(data.Response === "False"){
+
+            movieGrid.innerHTML = `
+                <p>No movies found.</p>
+            `;
+
+            return;
+        }
+
+        data.Search.forEach(async(movie)=>{
+
+            const detailsResponse = await fetch(
+                `https://www.omdbapi.com/?apikey=${API_KEY}&i=${movie.imdbID}&plot=short`
+            );
+
+            const details = await detailsResponse.json();
+
+            const card = document.createElement("div");
+
+            card.classList.add("card");
+
+            card.innerHTML = `
+
+                <img
+                    class="poster"
+                    src="${
+                        details.Poster !== "N/A"
+                        ? details.Poster
+                        : 'https://via.placeholder.com/300x450'
+                    }"
+                >
+
+                <div class="card-content">
+
+                    <h2>${details.Title}</h2>
+
+                    <div class="meta">
+
+                        <span>${details.Year}</span>
+
+                        <span class="rating">
+                            IMDb ${details.imdbRating}
+                        </span>
+
+                    </div>
+
+                    <p class="plot">
+                        ${details.Plot}
+                    </p>
+
+                </div>
+
+            `;
+
+            movieGrid.appendChild(card);
+
+        });
+
+    }catch(error){
+
+        loader.style.display = "none";
+
+        movieGrid.innerHTML = `
+            <p>Something went wrong.</p>
+        `;
+
+        console.log(error);
+
+    }
+
+}
+
+/* Enter key search */
+
+document
+.getElementById("searchInput")
+.addEventListener("keypress", function(e){
+
+    if(e.key === "Enter"){
+        searchMovies();
+    }
+
+});
